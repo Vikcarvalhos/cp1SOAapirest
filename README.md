@@ -15,7 +15,7 @@
 ### Clonar o projeto
 
 ``` bash
-git clone https://github.com/seu-repositorio/lojavirtualcp1.git
+git clone https://github.com/Vikcarvalhos/cp1SOAapirest
 cd lojavirtualcp1
 ```
 
